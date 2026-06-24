@@ -55,7 +55,6 @@ def display_books(sort_by="title"):
 add_book("1984", "George Orwell", 1949, "Dystopian")
 add_book("To Kill a Mockingbird", "Harper Lee", 1960, "Fiction")
 add_book("The Great Gatsby", "F. Scott Fitzgerald", 1925, "Classic")
-
 search_books("Fiction")
 search_books("Orwell")
 
